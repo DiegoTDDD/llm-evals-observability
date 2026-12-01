@@ -45,6 +45,12 @@ jobs:
           repository: ${{ matrix.repo }}
           ref: ${{ matrix.service == 'sec-mcp-agent' && env.SEC_MCP_AGENT_REF || env.FRAUD_AGENTS_REF }}
           path: ext/${{ matrix.service }}
+      - name: Start from no results
+        # The checkout holds the previous run's committed files and the project's own committed
+        # eval results; neither may be uploaded as this run's (R10).
+        run: |
+          rm -rf reports/live/${{ matrix.service }} ext/${{ matrix.service }}/eval/results.*
+          rm -f reports/live/langfuse-${{ matrix.service }}.json reports/live/spans-${{ matrix.service }}.jsonl
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -87,11 +93,17 @@ jobs:
           key: ollama-${{ env.MODEL }}
       - name: Ollama
         run: |
-          curl -fsSL https://ollama.com/install.sh | sh
+          # The install script download fails now and then (an HTTP 618 on 2026-11-30): retry it.
+          for i in 1 2 3 4 5; do
+            curl -fsSL --retry 3 --retry-all-errors https://ollama.com/install.sh -o /tmp/ollama-install.sh && break
+            echo "install script download failed (attempt $i)"; sleep 20
+          done
+          sh /tmp/ollama-install.sh
           ollama serve > /tmp/ollama.log 2>&1 &
           for i in $(seq 1 30); do curl -sf http://localhost:11434/api/version && break; sleep 2; done
           ollama pull "$MODEL"
       - name: Run the project's eval, traced
+        id: eval
         run: |
           eval "$(python -c "from evalobs.tracing import langfuse_env; import os; \
             [print(f'export {k}=\"{v}\"') for k, v in langfuse_env(os.environ['LANGFUSE_HOST'], \
@@ -105,7 +117,9 @@ jobs:
           python scripts/check_langfuse.py --min-traces ${{ matrix.min_traces }} \
             --out reports/live/langfuse-${{ matrix.service }}.json
       - name: Collect results
-        if: always()
+        # Only results this run's eval wrote: a failed eval uploads nothing, and the run shows
+        # the project as failed instead of an older copy.
+        if: always() && steps.eval.outcome == 'success'
         run: |
           mkdir -p reports/live/${{ matrix.service }}
           cp -r ext/${{ matrix.service }}/eval/results.* reports/live/${{ matrix.service }}/ || true
@@ -129,6 +143,11 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # A rerun of failed jobs would otherwise check out the run's original commit and
+          # conflict with what its first attempt already published; history.jsonl replaces a
+          # rerun's earlier entry, so starting from the newest main is safe (R10).
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"

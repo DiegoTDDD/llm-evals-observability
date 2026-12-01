@@ -3,6 +3,23 @@
 Real regressions found in the projects this repository evaluates, how each was detected, the
 fix, and the evidence. Newest first.
 
+## R10 — A failed project job published the project's committed results as the run's (the live pipeline itself)
+
+- **Detected by:** the failure e-mail of live run 46506619821 (2026-11-30). The fraud job failed at
+  "Ollama" (the install script download returned HTTP 618), yet the run's README showed fraud
+  numbers: 77% / 47% / 80%, the results committed in fraud-investigation-agents at d64fb86, with
+  "not measured" for summary faithfulness, which that version does measure.
+- **Cause:** "Collect results" ran `if: always()` and copied `eval/results.*` from the project
+  checkout, which holds the project's own committed results when its eval never ran; the Langfuse
+  file uploaded was the previous run's, committed in this repository. The automatic rerun then
+  passed, but its publish job checked out the run's original commit and failed to rebase onto
+  what the first attempt had published, so the fresh numbers never reached the README.
+- **Fix:** each project job deletes both kinds of stale file before it starts and collects
+  results only when its eval step succeeded; publish checks out the newest `main` (history.jsonl
+  replaces a rerun's entry); the Ollama install script download is retried.
+- **Repair:** run 46506619821 republished from its second attempt's artifacts: fraud graph 83%
+  pattern accuracy, single agent 40%, rules 80%, 90% of graph summaries faithful.
+
 ## R9 — Answers that contradicted the fraud model (sec-mcp-agent, found by labelling answers)
 
 - **Detected by:** labelling every fraud answer of eval runs 1 to 7 for `answers/v1`. In runs 5

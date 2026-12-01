@@ -106,10 +106,10 @@ Latest live results, qwen2.5:3b on CPU-only runners, both projects' own eval scr
 | --- | --- | --- |
 | Run | [46506619821](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46506619821) (2026-11-30) | [46506619821](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46506619821) (2026-11-30) |
 | Project version | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) |
-| End-to-end | 14 of 22 questions passed | graph 77% pattern accuracy (single agent 47%, rules 80%) |
-| Text that states only what the tools returned (the projects' own checks) | 20 of 22 answers | not measured at this version |
-| Traces in Langfuse (read back through its API) | 22 traces, 240 observations | 62 traces, 972 observations |
-| Observation types | 84 generations, 23 tool calls, 133 spans | 110 generations, 339 tool calls, 523 spans |
+| End-to-end | 14 of 22 questions passed | graph 83% pattern accuracy (single agent 40%, rules 80%) |
+| Text that states only what the tools returned (the projects' own checks) | 20 of 22 answers | graph 90% of summaries (single agent 50%) |
+| Traces in Langfuse (read back through its API) | 22 traces, 240 observations | 62 traces, 970 observations |
+| Observation types | 84 generations, 23 tool calls, 133 spans | 109 generations, 339 tool calls, 522 spans |
 | Live gate ([`baselines/live.json`](baselines/live.json)) | ✅ | ✅ |
 
 Every live run, model at temperature 0. Rows with the same project version differ only by the model's run-to-run variance, which sets the live gate's tolerances ([docs/regressions.md](docs/regressions.md#note--run-to-run-variance-is-real-so-the-live-gate-has-tolerances)). A job that fails is rerun automatically once ([`rerun-live.yml`](.github/workflows/rerun-live.yml)); one that fails twice turns the run red and is listed as failed here.
@@ -120,7 +120,7 @@ Every live run, model at temperature 0. Rows with the same project version diffe
 | [44567898582](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/44567898582) | 2026-11-19 | [80086e0](https://github.com/DiegoTDDD/sec-mcp-agent/commit/80086e0) | 17/22 | [4920573](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/4920573) | 80% | 43% | 80% |
 | [45249221224](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/45249221224) | 2026-11-23 | [e0bd06e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/e0bd06e) | 14/22 | [4920573](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/4920573) | 80% | 40% | 80% |
 | [46096097419](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46096097419) | 2026-11-28 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 17/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
-| [46506619821](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46506619821) | 2026-11-30 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 14/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 77% | 47% | 80% |
+| [46506619821](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46506619821) | 2026-11-30 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 14/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
 <!-- LIVE:END -->
 
 ## Run it

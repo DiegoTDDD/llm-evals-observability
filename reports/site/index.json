@@ -1,10 +1,28 @@
 {
- "spans": 240,
- "generated": "2026-11-30 21:35 UTC",
+ "spans": 1212,
+ "generated": "2026-12-01 13:28 UTC",
  "models": [
   "qwen2.5:3b"
  ],
  "roots": [
+  {
+   "service": "fraud-investigation-agents",
+   "run": "graph.investigate",
+   "calls": 30,
+   "errors": 0,
+   "p50": 29.241,
+   "p95": 63.686,
+   "total_seconds": 973.2
+  },
+  {
+   "service": "fraud-investigation-agents",
+   "run": "single_agent.investigate",
+   "calls": 30,
+   "errors": 0,
+   "p50": 15.722,
+   "p95": 19.384,
+   "total_seconds": 482.8
+  },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
@@ -16,6 +34,28 @@
   }
  ],
  "llm": [
+  {
+   "service": "fraud-investigation-agents",
+   "step": "Plan",
+   "calls": 30,
+   "errors": 0,
+   "p50": 12.016,
+   "p95": 16.309,
+   "total_seconds": 368.5,
+   "input_tokens": 5592,
+   "output_tokens": 5061
+  },
+  {
+   "service": "fraud-investigation-agents",
+   "step": "Report",
+   "calls": 80,
+   "errors": 0,
+   "p50": 13.351,
+   "p95": 19.367,
+   "total_seconds": 1085.5,
+   "input_tokens": 39528,
+   "output_tokens": 11474
+  },
   {
    "service": "sec-mcp-agent",
    "step": "AnswerDraft",
@@ -41,6 +81,30 @@
  ],
  "tools": [
   {
+   "tool": "score_transaction",
+   "calls": 64,
+   "errors": 0,
+   "p50": 0.009,
+   "p95": 0.015,
+   "total_seconds": 0.6
+  },
+  {
+   "tool": "get_recent_activity",
+   "calls": 101,
+   "errors": 0,
+   "p50": 0.003,
+   "p95": 0.008,
+   "total_seconds": 0.4
+  },
+  {
+   "tool": "get_card_profile",
+   "calls": 60,
+   "errors": 0,
+   "p50": 0.006,
+   "p95": 0.007,
+   "total_seconds": 0.3
+  },
+  {
    "tool": "search_filings",
    "calls": 19,
    "errors": 2,
@@ -49,12 +113,20 @@
    "total_seconds": 0.3
   },
   {
-   "tool": "score_transaction",
-   "calls": 4,
+   "tool": "get_alert",
+   "calls": 60,
    "errors": 0,
-   "p50": 0.015,
-   "p95": 0.017,
-   "total_seconds": 0.1
+   "p50": 0.003,
+   "p95": 0.004,
+   "total_seconds": 0.2
+  },
+  {
+   "tool": "get_last_location",
+   "calls": 58,
+   "errors": 0,
+   "p50": 0.001,
+   "p95": 0.005,
+   "total_seconds": 0.2
   }
  ],
  "tool_errors": [
