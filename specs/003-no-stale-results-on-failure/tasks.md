@@ -5,4 +5,4 @@
 - [x] T3 Publish from newest main
 - [x] T4 Retry the Ollama install download
 - [x] T5 Republish run 46506619821; regressions R10
-- [ ] T6 Next live run green and published
+- [x] T6 Live run 46656921226 green and published
