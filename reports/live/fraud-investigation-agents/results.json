@@ -17,14 +17,14 @@
    "verdict_accuracy": 0.8,
    "pattern_accuracy": 0.4,
    "errors": 0,
-   "median_seconds": 17.02,
+   "median_seconds": 16.25,
    "summary_faithful_rate": 0.5
   },
   "graph": {
    "verdict_accuracy": 0.867,
    "pattern_accuracy": 0.833,
    "errors": 0,
-   "median_seconds": 31.74,
+   "median_seconds": 30.19,
    "summary_faithful_rate": 0.9
   },
   "by_case_type": {
@@ -117,7 +117,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 24.84,
+     "seconds": 23.98,
      "error": null,
      "summary_ok": true
     },
@@ -127,13 +127,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 25.1,
+     "seconds": 22.82,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "012684ec-4582-4252-9cce-1335ae87bc0d",
+    "transaction_id": "ed7f8048-d15d-4d03-ae99-0da087db38ef",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -152,7 +152,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 9,734.55 on fashion in Sao Paulo at 2026-01-01T03:33:33.500000 (card card_0138, merchant Hudson-Bennett Co).",
       "data": {
-       "transaction_id": "012684ec-4582-4252-9cce-1335ae87bc0d",
+       "transaction_id": "ed7f8048-d15d-4d03-ae99-0da087db38ef",
        "card_id": "card_0138",
        "amount": 9734.55,
        "merchant": "Hudson-Bennett Co",
@@ -265,7 +265,7 @@
      },
      {
       "node": "planner",
-      "seconds": 14.32,
+      "seconds": 13.09,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -275,7 +275,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.72,
+      "seconds": 9.68,
       "detail": "fraud/high_amount (high) ['E2', 'E3']"
      },
      {
@@ -285,7 +285,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 25.1
+    "seconds": 22.82
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -324,7 +324,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 15.56,
+     "seconds": 14.4,
      "error": null,
      "summary_ok": true
     },
@@ -334,13 +334,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 25.22,
+     "seconds": 23.11,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "167bc971-5a6c-4011-b478-586724e36f67",
+    "transaction_id": "bf6fbe9c-856d-4e58-bbc9-07f596e10701",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -359,7 +359,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 11,939.70 on travel in Belo Horizonte at 2026-01-01T03:44:46.900000 (card card_0076, merchant Jackson-Coleman Partners).",
       "data": {
-       "transaction_id": "167bc971-5a6c-4011-b478-586724e36f67",
+       "transaction_id": "bf6fbe9c-856d-4e58-bbc9-07f596e10701",
        "card_id": "card_0076",
        "amount": 11939.7,
        "merchant": "Jackson-Coleman Partners",
@@ -472,17 +472,17 @@
      },
      {
       "node": "planner",
-      "seconds": 15.23,
+      "seconds": 13.77,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.04,
+      "seconds": 0.03,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 9.94,
+      "seconds": 9.3,
       "detail": "fraud/high_amount (high) ['E2', 'E1']"
      },
      {
@@ -492,7 +492,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 25.22
+    "seconds": 23.11
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -531,7 +531,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 17.75,
+     "seconds": 16.9,
      "error": null,
      "summary_ok": false
     },
@@ -541,13 +541,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 24.31,
+     "seconds": 22.84,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "5a94e4d6-5cac-432d-bd5b-d3a60b6d838d",
+    "transaction_id": "f3362e6f-7ac7-450a-b8c6-41c9b888a3fc",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -567,7 +567,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 7,503.88 on pharmacy in Belo Horizonte at 2026-01-01T03:55:47.600000 (card card_0073, merchant Reed-Blake Partners).",
       "data": {
-       "transaction_id": "5a94e4d6-5cac-432d-bd5b-d3a60b6d838d",
+       "transaction_id": "f3362e6f-7ac7-450a-b8c6-41c9b888a3fc",
        "card_id": "card_0073",
        "amount": 7503.88,
        "merchant": "Reed-Blake Partners",
@@ -699,17 +699,17 @@
      },
      {
       "node": "planner",
-      "seconds": 11.55,
+      "seconds": 10.55,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.04,
       "detail": "added ['E2', 'E3', 'E4', 'E5']"
      },
      {
       "node": "reporter",
-      "seconds": 12.71,
+      "seconds": 12.24,
       "detail": "fraud/high_amount (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -719,7 +719,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 24.31
+    "seconds": 22.84
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -758,7 +758,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 14.48,
+     "seconds": 13.85,
      "error": null,
      "summary_ok": true
     },
@@ -768,13 +768,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 26.91,
+     "seconds": 25.05,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "694e236b-0db9-4f1b-b9f0-a43cf283f5a7",
+    "transaction_id": "3992a17e-5f50-4ca2-8a07-c1bf3cdc649e",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -793,7 +793,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 6,725.70 on restaurant in Recife at 2026-01-01T03:55:03 (card card_0047, merchant Reed-Stokes Holdings).",
       "data": {
-       "transaction_id": "694e236b-0db9-4f1b-b9f0-a43cf283f5a7",
+       "transaction_id": "3992a17e-5f50-4ca2-8a07-c1bf3cdc649e",
        "card_id": "card_0047",
        "amount": 6725.7,
        "merchant": "Reed-Stokes Holdings",
@@ -908,7 +908,7 @@
      },
      {
       "node": "planner",
-      "seconds": 13.79,
+      "seconds": 12.54,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -918,7 +918,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 13.06,
+      "seconds": 12.47,
       "detail": "fraud/high_amount (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -928,7 +928,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 26.91
+    "seconds": 25.05
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -967,7 +967,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 17.02,
+     "seconds": 15.74,
      "error": null,
      "summary_ok": true
     },
@@ -977,13 +977,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 21.17,
+     "seconds": 19.87,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "34d43ae9-ceea-40e9-9ce5-b51d2235c6f5",
+    "transaction_id": "27f58d72-7776-4c2f-8920-0f3ab591f5d5",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -1002,7 +1002,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 10,674.15 on travel in Rio de Janeiro at 2026-01-01T03:26:11.400000 (card card_0048, merchant Hudson-Morris Inc).",
       "data": {
-       "transaction_id": "34d43ae9-ceea-40e9-9ce5-b51d2235c6f5",
+       "transaction_id": "27f58d72-7776-4c2f-8920-0f3ab591f5d5",
        "card_id": "card_0048",
        "amount": 10674.15,
        "merchant": "Hudson-Morris Inc",
@@ -1110,12 +1110,12 @@
     "trace": [
      {
       "node": "intake",
-      "seconds": 0.01,
+      "seconds": 0.0,
       "detail": "Purchase under review: R$ 10,674.15 on travel in Rio de Janeiro at 2026-01-01T03:26:11.400000 (card card_0048, merchant Hudson-Morris Inc)."
      },
      {
       "node": "planner",
-      "seconds": 10.32,
+      "seconds": 9.52,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -1125,7 +1125,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.81,
+      "seconds": 10.31,
       "detail": "fraud/high_amount (high) ['E2', 'E3']"
      },
      {
@@ -1135,7 +1135,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 21.17
+    "seconds": 19.87
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -1174,7 +1174,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 18.13,
+     "seconds": 17.93,
      "error": null,
      "summary_ok": true
     },
@@ -1184,13 +1184,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 22.83,
+     "seconds": 22.24,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "f3a76b00-b31b-4905-864e-9c03da55ca6e",
+    "transaction_id": "59d8a721-db45-47a6-816b-f7268d3702ba",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -1209,7 +1209,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 13,807.68 on pharmacy in Recife at 2026-01-01T03:45:09.700000 (card card_0183, merchant Ryan-Blake Group).",
       "data": {
-       "transaction_id": "f3a76b00-b31b-4905-864e-9c03da55ca6e",
+       "transaction_id": "59d8a721-db45-47a6-816b-f7268d3702ba",
        "card_id": "card_0183",
        "amount": 13807.68,
        "merchant": "Ryan-Blake Group",
@@ -1322,7 +1322,7 @@
      },
      {
       "node": "planner",
-      "seconds": 12.16,
+      "seconds": 11.61,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -1332,7 +1332,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.63,
+      "seconds": 10.6,
       "detail": "fraud/high_amount (high) ['E2', 'E3']"
      },
      {
@@ -1342,7 +1342,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 22.83
+    "seconds": 22.24
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -1381,7 +1381,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 17.02,
+     "seconds": 16.92,
      "error": null,
      "summary_ok": false
     },
@@ -1391,13 +1391,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 19.63,
+     "seconds": 19.79,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "55fb0cae-5400-4e69-a1f5-a516fbf7d742",
+    "transaction_id": "ae559ad1-c192-4fed-b634-f8a3bcaaf59f",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -1416,7 +1416,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 10,270.87 on restaurant in Sao Paulo at 2026-01-01T03:26:56.500000 (card card_0012, merchant Stokes-Carter Ltd).",
       "data": {
-       "transaction_id": "55fb0cae-5400-4e69-a1f5-a516fbf7d742",
+       "transaction_id": "ae559ad1-c192-4fed-b634-f8a3bcaaf59f",
        "card_id": "card_0012",
        "amount": 10270.87,
        "merchant": "Stokes-Carter Ltd",
@@ -1529,7 +1529,7 @@
      },
      {
       "node": "planner",
-      "seconds": 9.6,
+      "seconds": 9.61,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -1539,7 +1539,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 9.98,
+      "seconds": 10.14,
       "detail": "fraud/high_amount (high) ['E2', 'E3']"
      },
      {
@@ -1549,7 +1549,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 19.63
+    "seconds": 19.79
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -1588,7 +1588,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 14.66,
+     "seconds": 14.38,
      "error": null,
      "summary_ok": false
     },
@@ -1598,13 +1598,13 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 39.23,
+     "seconds": 36.67,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "472a73eb-c313-48f7-a85e-e3fadd7748b2",
+    "transaction_id": "89606f2a-ab1b-48c6-8f42-90833444e5f7",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -1624,7 +1624,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 5,296.55 on groceries in Rio de Janeiro at 2026-01-01T03:55:05.900000 (card card_0113, merchant Bennett-Stokes Ltd).",
       "data": {
-       "transaction_id": "472a73eb-c313-48f7-a85e-e3fadd7748b2",
+       "transaction_id": "89606f2a-ab1b-48c6-8f42-90833444e5f7",
        "card_id": "card_0113",
        "amount": 5296.55,
        "merchant": "Bennett-Stokes Ltd",
@@ -1763,17 +1763,17 @@
      },
      {
       "node": "planner",
-      "seconds": 11.44,
+      "seconds": 10.65,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.04,
+      "seconds": 0.03,
       "detail": "added ['E2', 'E3', 'E4', 'E5']"
      },
      {
       "node": "reporter",
-      "seconds": 9.61,
+      "seconds": 8.8,
       "detail": "fraud/high_amount (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -1783,7 +1783,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 18.12,
+      "seconds": 17.17,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -1793,7 +1793,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 39.22
+    "seconds": 36.66
    },
    "fixed_by_rework": false,
    "broken_by_rework": true
@@ -1832,7 +1832,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 15.98,
+     "seconds": 14.79,
      "error": null,
      "summary_ok": false
     },
@@ -1842,13 +1842,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 34.98,
+     "seconds": 32.7,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "9dde83ca-9372-4b6c-8c36-83b372e393ad",
+    "transaction_id": "2fe19c0d-6fbd-4a4d-a9a7-448ab8b5bb17",
     "plan": {
      "hypotheses": [
       "card_testing",
@@ -1868,7 +1868,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 3.18 on entertainment in Salvador at 2026-01-01T03:35:45.700000 (card card_0104, merchant Reed-Grant Co).",
       "data": {
-       "transaction_id": "9dde83ca-9372-4b6c-8c36-83b372e393ad",
+       "transaction_id": "2fe19c0d-6fbd-4a4d-a9a7-448ab8b5bb17",
        "card_id": "card_0104",
        "amount": 3.18,
        "merchant": "Reed-Grant Co",
@@ -2006,22 +2006,22 @@
     "trace": [
      {
       "node": "intake",
-      "seconds": 0.01,
+      "seconds": 0.0,
       "detail": "Purchase under review: R$ 3.18 on entertainment in Salvador at 2026-01-01T03:35:45.700000 (card card_0104, merchant Reed-Grant Co)."
      },
      {
       "node": "planner",
-      "seconds": 11.03,
+      "seconds": 10.01,
       "detail": "hypotheses=['card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.04,
+      "seconds": 0.03,
       "detail": "added ['E2', 'E3', 'E4', 'E5']"
      },
      {
       "node": "reporter",
-      "seconds": 10.14,
+      "seconds": 9.65,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4', 'E5']"
      },
      {
@@ -2031,7 +2031,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 13.75,
+      "seconds": 13.0,
       "detail": "fraud/card_testing (high) ['E3', 'E4', 'E5']"
      },
      {
@@ -2041,7 +2041,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 34.98
+    "seconds": 32.7
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -2080,7 +2080,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 19.21,
+     "seconds": 18.24,
      "error": null,
      "summary_ok": true
     },
@@ -2090,13 +2090,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 34.87,
+     "seconds": 32.45,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "28263110-9321-4228-b365-03c1ea375ed9",
+    "transaction_id": "5932ae07-829d-4ce4-a5e4-ee790d48d1f5",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -2116,7 +2116,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 3.96 on entertainment in Belo Horizonte at 2026-01-01T03:46:42.700000 (card card_0080, merchant Grant-Blake Inc).",
       "data": {
-       "transaction_id": "28263110-9321-4228-b365-03c1ea375ed9",
+       "transaction_id": "5932ae07-829d-4ce4-a5e4-ee790d48d1f5",
        "card_id": "card_0080",
        "amount": 3.96,
        "merchant": "Grant-Blake Inc",
@@ -2255,17 +2255,17 @@
      },
      {
       "node": "planner",
-      "seconds": 13.5,
+      "seconds": 12.72,
       "detail": "hypotheses=['high_amount', 'card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location']"
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.02,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 9.96,
+      "seconds": 9.09,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -2275,12 +2275,12 @@
      },
      {
       "node": "researcher",
-      "seconds": 0.02,
+      "seconds": 0.01,
       "detail": "added ['E5']"
      },
      {
       "node": "reporter",
-      "seconds": 11.35,
+      "seconds": 10.59,
       "detail": "fraud/card_testing (high) ['E3', 'E4']"
      },
      {
@@ -2290,7 +2290,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 34.86
+    "seconds": 32.45
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -2329,7 +2329,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 18.42,
+     "seconds": 17.46,
      "error": null,
      "summary_ok": true
     },
@@ -2339,13 +2339,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 29.11,
+     "seconds": 27.28,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "0107e775-24fb-4122-bfe3-8c506216aba8",
+    "transaction_id": "a7af343e-af99-42e8-bc98-8a835ab65f4d",
     "plan": {
      "hypotheses": [],
      "checks": [],
@@ -2357,7 +2357,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 0.54 on entertainment in Salvador at 2026-01-01T03:51:57 (card card_0010, merchant Coleman-Carter Co).",
       "data": {
-       "transaction_id": "0107e775-24fb-4122-bfe3-8c506216aba8",
+       "transaction_id": "a7af343e-af99-42e8-bc98-8a835ab65f4d",
        "card_id": "card_0010",
        "amount": 0.54,
        "merchant": "Coleman-Carter Co",
@@ -2486,7 +2486,7 @@
      },
      {
       "node": "planner",
-      "seconds": 10.17,
+      "seconds": 9.29,
       "detail": "hypotheses=[] checks=[]"
      },
      {
@@ -2496,7 +2496,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 7.25,
+      "seconds": 6.72,
       "detail": "fraud/card_testing (high) ['E1']"
      },
      {
@@ -2506,12 +2506,12 @@
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.04,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 11.64,
+      "seconds": 11.21,
       "detail": "fraud/card_testing (high) ['E1', 'E4']"
      },
      {
@@ -2521,7 +2521,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 29.11
+    "seconds": 27.27
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -2560,7 +2560,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 15.87,
+     "seconds": 15.04,
      "error": null,
      "summary_ok": false
     },
@@ -2570,13 +2570,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 33.52,
+     "seconds": 31.23,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "dfa5eb62-cd6f-49f8-b5f1-f73d4170cb5d",
+    "transaction_id": "c5e7a466-ae90-4b42-a35c-e72e99a6db8b",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -2597,7 +2597,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1.46 on entertainment in Belo Horizonte at 2026-01-01T03:32:41.500000 (card card_0137, merchant Stokes-Coleman Partners).",
       "data": {
-       "transaction_id": "dfa5eb62-cd6f-49f8-b5f1-f73d4170cb5d",
+       "transaction_id": "c5e7a466-ae90-4b42-a35c-e72e99a6db8b",
        "card_id": "card_0137",
        "amount": 1.46,
        "merchant": "Stokes-Coleman Partners",
@@ -2736,17 +2736,17 @@
      },
      {
       "node": "planner",
-      "seconds": 11.55,
+      "seconds": 10.61,
       "detail": "hypotheses=['high_amount', 'card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.04,
       "detail": "added ['E2', 'E3', 'E4', 'E5']"
      },
      {
       "node": "reporter",
-      "seconds": 9.73,
+      "seconds": 9.07,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4', 'E5']"
      },
      {
@@ -2756,7 +2756,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 12.19,
+      "seconds": 11.5,
       "detail": "fraud/card_testing (high) ['E3', 'E4']"
      },
      {
@@ -2766,7 +2766,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 33.52
+    "seconds": 31.23
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -2805,7 +2805,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 18.42,
+     "seconds": 17.37,
      "error": null,
      "summary_ok": false
     },
@@ -2815,13 +2815,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 43.35,
+     "seconds": 41.08,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "1f6b6c53-6e10-41c1-923f-60d763a97189",
+    "transaction_id": "e18c8424-d199-43d6-b0e8-b0c590f78e9a",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -2842,7 +2842,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 2.58 on entertainment in Sao Paulo at 2026-01-01T03:51:56.700000 (card card_0010, merchant Jackson-Blake Co).",
       "data": {
-       "transaction_id": "1f6b6c53-6e10-41c1-923f-60d763a97189",
+       "transaction_id": "e18c8424-d199-43d6-b0e8-b0c590f78e9a",
        "card_id": "card_0010",
        "amount": 2.58,
        "merchant": "Jackson-Blake Co",
@@ -2983,7 +2983,7 @@
      },
      {
       "node": "planner",
-      "seconds": 17.48,
+      "seconds": 16.44,
       "detail": "hypotheses=['high_amount', 'card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
@@ -2993,7 +2993,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 12.44,
+      "seconds": 11.49,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -3003,7 +3003,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 13.39,
+      "seconds": 13.1,
       "detail": "fraud/card_testing (high) ['E3', 'E4']"
      },
      {
@@ -3013,7 +3013,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 43.34
+    "seconds": 41.08
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -3052,7 +3052,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 15.14,
+     "seconds": 14.21,
      "error": null,
      "summary_ok": true
     },
@@ -3062,13 +3062,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 34.68,
+     "seconds": 32.62,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "c76cd6aa-bfee-4190-9d6c-4c60be6e3e4f",
+    "transaction_id": "45762e6c-c6db-411a-a67d-bce2941bf670",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -3088,7 +3088,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 2.69 on entertainment in Sao Paulo at 2026-01-01T03:33:23 (card card_0199, merchant Coleman-Foster Partners).",
       "data": {
-       "transaction_id": "c76cd6aa-bfee-4190-9d6c-4c60be6e3e4f",
+       "transaction_id": "45762e6c-c6db-411a-a67d-bce2941bf670",
        "card_id": "card_0199",
        "amount": 2.69,
        "merchant": "Coleman-Foster Partners",
@@ -3225,12 +3225,12 @@
     "trace": [
      {
       "node": "intake",
-      "seconds": 0.01,
+      "seconds": 0.0,
       "detail": "Purchase under review: R$ 2.69 on entertainment in Sao Paulo at 2026-01-01T03:33:23 (card card_0199, merchant Coleman-Foster Partners)."
      },
      {
       "node": "planner",
-      "seconds": 10.5,
+      "seconds": 9.73,
       "detail": "hypotheses=['high_amount', 'card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location']"
      },
      {
@@ -3240,7 +3240,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 8.26,
+      "seconds": 7.85,
       "detail": "fraud/card_testing (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -3255,7 +3255,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 15.87,
+      "seconds": 14.98,
       "detail": "fraud/card_testing (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -3265,7 +3265,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 34.68
+    "seconds": 32.62
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -3304,7 +3304,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 13.82,
+     "seconds": 12.96,
      "error": null,
      "summary_ok": true
     },
@@ -3314,13 +3314,13 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 63.01,
+     "seconds": 58.51,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "dfc045b2-31b3-4e35-b660-dadb227d8e7e",
+    "transaction_id": "1660a955-dac5-4f88-8572-36f1e59dbf31",
     "plan": {
      "hypotheses": [],
      "checks": [],
@@ -3332,7 +3332,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 0.69 on entertainment in Sao Paulo at 2026-01-01T03:25:55.800000 (card card_0056, merchant Blake-Jackson Group).",
       "data": {
-       "transaction_id": "dfc045b2-31b3-4e35-b660-dadb227d8e7e",
+       "transaction_id": "1660a955-dac5-4f88-8572-36f1e59dbf31",
        "card_id": "card_0056",
        "amount": 0.69,
        "merchant": "Blake-Jackson Group",
@@ -3469,7 +3469,7 @@
      },
      {
       "node": "planner",
-      "seconds": 10.73,
+      "seconds": 9.99,
       "detail": "hypotheses=[] checks=[]"
      },
      {
@@ -3479,7 +3479,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 8.71,
+      "seconds": 8.29,
       "detail": "fraud/card_testing (high) ['E1']"
      },
      {
@@ -3494,7 +3494,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 18.97,
+      "seconds": 17.83,
       "detail": "fraud/card_testing (high) ['E1', 'E4']"
      },
      {
@@ -3504,7 +3504,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 24.56,
+      "seconds": 22.36,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -3514,7 +3514,7 @@
      }
     ],
     "llm_calls": 4,
-    "seconds": 63.01
+    "seconds": 58.51
    },
    "fixed_by_rework": false,
    "broken_by_rework": true
@@ -3553,7 +3553,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 13.57,
+     "seconds": 12.72,
      "error": null,
      "summary_ok": true
     },
@@ -3563,13 +3563,13 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 24.32,
+     "seconds": 22.29,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "acbc8480-595b-4b22-b802-77a2f4ac216a",
+    "transaction_id": "5b1578cd-dff7-4c7b-b6a4-bae42fa4051a",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -3590,7 +3590,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 2.34 on entertainment in Porto Alegre at 2026-01-01T04:06:59.300000 (card card_0070, merchant Bennett-Stokes Holdings).",
       "data": {
-       "transaction_id": "acbc8480-595b-4b22-b802-77a2f4ac216a",
+       "transaction_id": "5b1578cd-dff7-4c7b-b6a4-bae42fa4051a",
        "card_id": "card_0070",
        "amount": 2.34,
        "merchant": "Bennett-Stokes Holdings",
@@ -3722,7 +3722,7 @@
      },
      {
       "node": "planner",
-      "seconds": 15.69,
+      "seconds": 14.55,
       "detail": "hypotheses=['high_amount', 'card_testing', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
@@ -3732,7 +3732,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 8.58,
+      "seconds": 7.69,
       "detail": "legitimate/none (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -3742,7 +3742,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 24.32
+    "seconds": 22.29
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -3781,7 +3781,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 20.55,
+     "seconds": 19.39,
      "error": null,
      "summary_ok": false
     },
@@ -3791,13 +3791,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 25.44,
+     "seconds": 23.48,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "2f511c6c-be86-4991-ba44-826b7fd93462",
+    "transaction_id": "31fe4881-e7f8-4f5e-8e7f-ebd79a0d225b",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -3816,7 +3816,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,350.02 on fuel in Fortaleza at 2026-01-01T03:25:01.900000 (card card_0182, merchant Hayes-Foster Inc).",
       "data": {
-       "transaction_id": "2f511c6c-be86-4991-ba44-826b7fd93462",
+       "transaction_id": "31fe4881-e7f8-4f5e-8e7f-ebd79a0d225b",
        "card_id": "card_0182",
        "amount": 1350.02,
        "merchant": "Hayes-Foster Inc",
@@ -3930,7 +3930,7 @@
      },
      {
       "node": "planner",
-      "seconds": 15.09,
+      "seconds": 13.97,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -3940,7 +3940,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.31,
+      "seconds": 9.47,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -3950,7 +3950,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 25.44
+    "seconds": 23.48
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -3989,7 +3989,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 18.1,
+     "seconds": 17.16,
      "error": null,
      "summary_ok": false
     },
@@ -3999,13 +3999,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 49.34,
+     "seconds": 45.16,
      "error": null,
      "summary_ok": false
     }
    },
    "graph": {
-    "transaction_id": "cb5c686b-3662-46f4-9e1a-f44ba56dd719",
+    "transaction_id": "d342dc6e-ed6b-4704-9cf7-cf1d516f0360",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -4024,7 +4024,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 701.16 on fashion in Fortaleza at 2026-01-01T04:06:30 (card card_0141, merchant Nolan-Carter Holdings).",
       "data": {
-       "transaction_id": "cb5c686b-3662-46f4-9e1a-f44ba56dd719",
+       "transaction_id": "d342dc6e-ed6b-4704-9cf7-cf1d516f0360",
        "card_id": "card_0141",
        "amount": 701.16,
        "merchant": "Nolan-Carter Holdings",
@@ -4157,7 +4157,7 @@
      },
      {
       "node": "planner",
-      "seconds": 13.21,
+      "seconds": 12.18,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -4167,7 +4167,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 12.94,
+      "seconds": 11.73,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -4177,7 +4177,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 13.04,
+      "seconds": 12.0,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -4187,7 +4187,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.11,
+      "seconds": 9.2,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -4197,7 +4197,7 @@
      }
     ],
     "llm_calls": 4,
-    "seconds": 49.34
+    "seconds": 45.16
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -4236,7 +4236,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 17.99,
+     "seconds": 17.73,
      "error": null,
      "summary_ok": false
     },
@@ -4246,13 +4246,13 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 72.82,
+     "seconds": 69.8,
      "error": null,
      "summary_ok": false
     }
    },
    "graph": {
-    "transaction_id": "a8f9c5a5-cf21-4c37-a875-6378cfd25650",
+    "transaction_id": "a355de1a-f568-4fe7-bfc6-f99250bbd05f",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -4271,7 +4271,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,205.61 on travel in Curitiba at 2026-01-01T03:32:49.700000 (card card_0155, merchant Hudson-Stokes Partners).",
       "data": {
-       "transaction_id": "a8f9c5a5-cf21-4c37-a875-6378cfd25650",
+       "transaction_id": "a355de1a-f568-4fe7-bfc6-f99250bbd05f",
        "card_id": "card_0155",
        "amount": 1205.61,
        "merchant": "Hudson-Stokes Partners",
@@ -4403,17 +4403,17 @@
      },
      {
       "node": "planner",
-      "seconds": 15.17,
+      "seconds": 14.73,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.05,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 15.0,
+      "seconds": 14.32,
       "detail": "fraud/high_amount (high) ['E2', 'E3']"
      },
      {
@@ -4423,7 +4423,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 20.67,
+      "seconds": 19.94,
       "detail": "fraud/high_amount (medium) ['E2', 'E3']"
      },
      {
@@ -4433,7 +4433,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 21.94,
+      "seconds": 20.75,
       "detail": "fraud/high_amount (low) ['E2', 'E3']"
      },
      {
@@ -4443,7 +4443,7 @@
      }
     ],
     "llm_calls": 4,
-    "seconds": 72.82
+    "seconds": 69.8
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -4482,7 +4482,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 18.49,
+     "seconds": 17.58,
      "error": null,
      "summary_ok": false
     },
@@ -4492,13 +4492,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 32.91,
+     "seconds": 30.97,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "63efa212-bc8c-43fc-89da-c318692449b0",
+    "transaction_id": "807e5421-d403-42eb-8586-27902cc1a2bf",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -4517,7 +4517,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,048.17 on groceries in Fortaleza at 2026-01-01T03:38:20.300000 (card card_0048, merchant Jackson-Bennett Partners).",
       "data": {
-       "transaction_id": "63efa212-bc8c-43fc-89da-c318692449b0",
+       "transaction_id": "807e5421-d403-42eb-8586-27902cc1a2bf",
        "card_id": "card_0048",
        "amount": 1048.17,
        "merchant": "Jackson-Bennett Partners",
@@ -4639,7 +4639,7 @@
      },
      {
       "node": "planner",
-      "seconds": 11.63,
+      "seconds": 10.84,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -4649,7 +4649,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 11.49,
+      "seconds": 10.75,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -4659,7 +4659,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 9.74,
+      "seconds": 9.34,
       "detail": "fraud/impossible_travel (medium) ['E2', 'E3', 'E4']"
      },
      {
@@ -4669,7 +4669,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 32.91
+    "seconds": 30.97
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -4708,7 +4708,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 17.99,
+     "seconds": 16.77,
      "error": null,
      "summary_ok": false
     },
@@ -4718,13 +4718,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 26.03,
+     "seconds": 24.74,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "8f351803-0bd9-4eba-9687-e508a988580f",
+    "transaction_id": "24953698-8e45-4a3e-9519-5685a4e23ff5",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -4743,7 +4743,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,326.92 on fuel in Porto Alegre at 2026-01-01T03:26:00.900000 (card card_0062, merchant Foster-Ryan Co).",
       "data": {
-       "transaction_id": "8f351803-0bd9-4eba-9687-e508a988580f",
+       "transaction_id": "24953698-8e45-4a3e-9519-5685a4e23ff5",
        "card_id": "card_0062",
        "amount": 1326.92,
        "merchant": "Foster-Ryan Co",
@@ -4857,7 +4857,7 @@
      },
      {
       "node": "planner",
-      "seconds": 14.86,
+      "seconds": 14.17,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -4867,7 +4867,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 11.12,
+      "seconds": 10.53,
       "detail": "fraud/impossible_travel (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -4877,7 +4877,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 26.03
+    "seconds": 24.74
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -4916,7 +4916,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 17.7,
+     "seconds": 16.94,
      "error": null,
      "summary_ok": false
     },
@@ -4926,13 +4926,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 34.86,
+     "seconds": 32.88,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "4a3a8920-cda6-43e1-bfec-45c68433106b",
+    "transaction_id": "fc6a44d1-0f36-4023-bc8d-bedd3632b4ae",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -4951,7 +4951,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,246.28 on travel in Manaus at 2026-01-01T04:09:04.400000 (card card_0142, merchant Morris-Carter Holdings).",
       "data": {
-       "transaction_id": "4a3a8920-cda6-43e1-bfec-45c68433106b",
+       "transaction_id": "fc6a44d1-0f36-4023-bc8d-bedd3632b4ae",
        "card_id": "card_0142",
        "amount": 1246.28,
        "merchant": "Morris-Carter Holdings",
@@ -5073,7 +5073,7 @@
      },
      {
       "node": "planner",
-      "seconds": 12.47,
+      "seconds": 11.76,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -5083,7 +5083,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 12.3,
+      "seconds": 11.45,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -5093,7 +5093,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.04,
+      "seconds": 9.63,
       "detail": "fraud/impossible_travel (medium) ['E2', 'E3', 'E4']"
      },
      {
@@ -5103,7 +5103,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 34.86
+    "seconds": 32.87
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -5142,7 +5142,7 @@
       "verdict": true,
       "pattern": false
      },
-     "seconds": 18.87,
+     "seconds": 18.17,
      "error": null,
      "summary_ok": false
     },
@@ -5152,13 +5152,13 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 67.36,
+     "seconds": 64.07,
      "error": null,
      "summary_ok": false
     }
    },
    "graph": {
-    "transaction_id": "0a55a7ab-8d83-49ff-81dd-27e168db88f1",
+    "transaction_id": "b1f2cbeb-afb6-4d93-8d0a-b34cec8ac219",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -5177,7 +5177,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 675.88 on travel in Belo Horizonte at 2026-01-01T03:30:41.600000 (card card_0077, merchant Bennett-Coleman Holdings).",
       "data": {
-       "transaction_id": "0a55a7ab-8d83-49ff-81dd-27e168db88f1",
+       "transaction_id": "b1f2cbeb-afb6-4d93-8d0a-b34cec8ac219",
        "card_id": "card_0077",
        "amount": 675.88,
        "merchant": "Bennett-Coleman Holdings",
@@ -5314,7 +5314,7 @@
      },
      {
       "node": "planner",
-      "seconds": 13.44,
+      "seconds": 12.93,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -5324,7 +5324,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 17.28,
+      "seconds": 16.23,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -5334,7 +5334,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 19.42,
+      "seconds": 18.74,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -5344,7 +5344,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 17.18,
+      "seconds": 16.11,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -5354,7 +5354,7 @@
      }
     ],
     "llm_calls": 4,
-    "seconds": 67.36
+    "seconds": 64.07
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -5393,7 +5393,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 14.21,
+     "seconds": 13.99,
      "error": null,
      "summary_ok": true
     },
@@ -5403,13 +5403,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 30.57,
+     "seconds": 29.41,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "fe4eeba3-b774-4868-9b7c-38497ae28187",
+    "transaction_id": "e3c4fe58-0003-4894-86dc-ea4ae0c299ed",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -5428,7 +5428,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 99.17 on groceries in Recife at 2026-01-01T04:04:15.500000 (card card_0047, merchant Stokes-Reed Group).",
       "data": {
-       "transaction_id": "fe4eeba3-b774-4868-9b7c-38497ae28187",
+       "transaction_id": "e3c4fe58-0003-4894-86dc-ea4ae0c299ed",
        "card_id": "card_0047",
        "amount": 99.17,
        "merchant": "Stokes-Reed Group",
@@ -5542,7 +5542,7 @@
      },
      {
       "node": "planner",
-      "seconds": 19.91,
+      "seconds": 19.14,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -5552,7 +5552,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.61,
+      "seconds": 10.22,
       "detail": "legitimate/none (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -5562,7 +5562,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 30.57
+    "seconds": 29.41
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -5601,7 +5601,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 14.86,
+     "seconds": 14.69,
      "error": null,
      "summary_ok": true
     },
@@ -5611,13 +5611,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 24.79,
+     "seconds": 24.09,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "1d92a3c9-4dc0-46eb-a66d-097f3a2be53e",
+    "transaction_id": "f8fd4e84-a6e2-4118-99fe-a9a2301bb975",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -5636,7 +5636,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 184.72 on restaurant in Fortaleza at 2026-01-01T03:59:42.900000 (card card_0172, merchant Jackson-Blake Group).",
       "data": {
-       "transaction_id": "1d92a3c9-4dc0-46eb-a66d-097f3a2be53e",
+       "transaction_id": "f8fd4e84-a6e2-4118-99fe-a9a2301bb975",
        "card_id": "card_0172",
        "amount": 184.72,
        "merchant": "Jackson-Blake Group",
@@ -5749,7 +5749,7 @@
      },
      {
       "node": "planner",
-      "seconds": 14.45,
+      "seconds": 14.17,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -5759,7 +5759,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 10.29,
+      "seconds": 9.87,
       "detail": "legitimate/none (high) ['E2', 'E3']"
      },
      {
@@ -5769,7 +5769,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 24.79
+    "seconds": 24.09
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -5808,7 +5808,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 15.46,
+     "seconds": 15.14,
      "error": null,
      "summary_ok": true
     },
@@ -5818,13 +5818,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 21.53,
+     "seconds": 20.81,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "db38e40c-ce53-4744-8c5b-322299a44564",
+    "transaction_id": "e3a2dd6f-23a1-4de2-80be-d6eba624eeea",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -5843,7 +5843,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 243.56 on entertainment in Belo Horizonte at 2026-01-01T03:33:45.900000 (card card_0170, merchant Grant-Ryan LLC).",
       "data": {
-       "transaction_id": "db38e40c-ce53-4744-8c5b-322299a44564",
+       "transaction_id": "e3a2dd6f-23a1-4de2-80be-d6eba624eeea",
        "card_id": "card_0170",
        "amount": 243.56,
        "merchant": "Grant-Ryan LLC",
@@ -5956,17 +5956,17 @@
      },
      {
       "node": "planner",
-      "seconds": 10.95,
+      "seconds": 10.57,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
       "node": "researcher",
-      "seconds": 0.03,
+      "seconds": 0.04,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 10.53,
+      "seconds": 10.19,
       "detail": "legitimate/none (high) ['E2', 'E3']"
      },
      {
@@ -5976,7 +5976,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 21.53
+    "seconds": 20.81
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -6015,7 +6015,7 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 12.86,
+     "seconds": 12.55,
      "error": null,
      "summary_ok": true
     },
@@ -6025,13 +6025,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 22.57,
+     "seconds": 21.7,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "cc3602cd-1f7c-4749-a1e4-21254f623e82",
+    "transaction_id": "256ae4d6-6a43-4a36-94e3-6a3e8cd4156b",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -6051,7 +6051,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 12.25 on pharmacy in Brasilia at 2026-01-01T03:45:11.700000 (card card_0169, merchant Nolan-Ryan LLC).",
       "data": {
-       "transaction_id": "cc3602cd-1f7c-4749-a1e4-21254f623e82",
+       "transaction_id": "256ae4d6-6a43-4a36-94e3-6a3e8cd4156b",
        "card_id": "card_0169",
        "amount": 12.25,
        "merchant": "Nolan-Ryan LLC",
@@ -6182,7 +6182,7 @@
      },
      {
       "node": "planner",
-      "seconds": 15.33,
+      "seconds": 14.84,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'recent_activity', 'last_location', 'model_score']"
      },
      {
@@ -6192,7 +6192,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 7.19,
+      "seconds": 6.82,
       "detail": "legitimate/none (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -6202,7 +6202,7 @@
      }
     ],
     "llm_calls": 2,
-    "seconds": 22.57
+    "seconds": 21.7
    },
    "fixed_by_rework": false,
    "broken_by_rework": false
@@ -6241,7 +6241,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 18.02,
+     "seconds": 17.63,
      "error": null,
      "summary_ok": false
     },
@@ -6251,13 +6251,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 46.71,
+     "seconds": 45.21,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "18bec0e3-befd-4f0b-979f-95ffef50b87c",
+    "transaction_id": "830c4a9b-f691-47ad-855f-99d9652fe610",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -6276,7 +6276,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 66.48 on entertainment in Curitiba at 2026-01-01T03:46:58.700000 (card card_0143, merchant Ryan-Reed LLC).",
       "data": {
-       "transaction_id": "18bec0e3-befd-4f0b-979f-95ffef50b87c",
+       "transaction_id": "830c4a9b-f691-47ad-855f-99d9652fe610",
        "card_id": "card_0143",
        "amount": 66.48,
        "merchant": "Ryan-Reed LLC",
@@ -6399,7 +6399,7 @@
      },
      {
       "node": "planner",
-      "seconds": 14.67,
+      "seconds": 13.97,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'model_score', 'last_location']"
      },
      {
@@ -6409,7 +6409,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 13.46,
+      "seconds": 13.06,
       "detail": "fraud/high_amount (high) ['E2', 'E3', 'E4']"
      },
      {
@@ -6419,7 +6419,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 18.53,
+      "seconds": 18.13,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3', 'E4']"
      },
      {
@@ -6429,7 +6429,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 46.71
+    "seconds": 45.21
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -6468,7 +6468,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 14.8,
+     "seconds": 14.3,
      "error": null,
      "summary_ok": false
     },
@@ -6478,13 +6478,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 43.24,
+     "seconds": 40.33,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "4178072b-1b44-4987-97c2-4a50a4da7f55",
+    "transaction_id": "c797d27a-5329-4508-9b8b-2e339882fec7",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -6503,7 +6503,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 1,928.52 on electronics in Salvador at 2026-01-01T03:26:58.500000 (card card_0031, merchant Carter-Stokes Holdings).",
       "data": {
-       "transaction_id": "4178072b-1b44-4987-97c2-4a50a4da7f55",
+       "transaction_id": "c797d27a-5329-4508-9b8b-2e339882fec7",
        "card_id": "card_0031",
        "amount": 1928.52,
        "merchant": "Carter-Stokes Holdings",
@@ -6626,17 +6626,17 @@
      },
      {
       "node": "planner",
-      "seconds": 13.81,
+      "seconds": 13.06,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
       "node": "researcher",
-      "seconds": 0.04,
+      "seconds": 0.03,
       "detail": "added ['E2', 'E3', 'E4']"
      },
      {
       "node": "reporter",
-      "seconds": 11.52,
+      "seconds": 10.44,
       "detail": "fraud/high_amount (high) ['E2', 'E4']"
      },
      {
@@ -6646,7 +6646,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 17.87,
+      "seconds": 16.79,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -6656,7 +6656,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 43.24
+    "seconds": 40.33
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
@@ -6695,7 +6695,7 @@
       "verdict": false,
       "pattern": false
      },
-     "seconds": 15.05,
+     "seconds": 14.31,
      "error": null,
      "summary_ok": true
     },
@@ -6705,13 +6705,13 @@
       "verdict": true,
       "pattern": true
      },
-     "seconds": 37.23,
+     "seconds": 34.78,
      "error": null,
      "summary_ok": true
     }
    },
    "graph": {
-    "transaction_id": "f2b10916-3686-4e53-a292-ec03c892953e",
+    "transaction_id": "39872ef2-63be-4d98-b61b-f75178828134",
     "plan": {
      "hypotheses": [
       "high_amount",
@@ -6730,7 +6730,7 @@
       "check": "alert",
       "fact": "Purchase under review: R$ 332.94 on electronics in Salvador at 2026-01-01T04:09:34.200000 (card card_0095, merchant Carter-Blake Co).",
       "data": {
-       "transaction_id": "f2b10916-3686-4e53-a292-ec03c892953e",
+       "transaction_id": "39872ef2-63be-4d98-b61b-f75178828134",
        "card_id": "card_0095",
        "amount": 332.94,
        "merchant": "Carter-Blake Co",
@@ -6853,7 +6853,7 @@
      },
      {
       "node": "planner",
-      "seconds": 10.78,
+      "seconds": 9.8,
       "detail": "hypotheses=['high_amount', 'impossible_travel'] checks=['card_profile', 'last_location', 'model_score']"
      },
      {
@@ -6863,7 +6863,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 12.36,
+      "seconds": 11.48,
       "detail": "fraud/high_amount (high) ['E2', 'E4']"
      },
      {
@@ -6873,7 +6873,7 @@
      },
      {
       "node": "reporter",
-      "seconds": 14.04,
+      "seconds": 13.46,
       "detail": "legitimate/none (high) ['E1', 'E2', 'E3']"
      },
      {
@@ -6883,7 +6883,7 @@
      }
     ],
     "llm_calls": 3,
-    "seconds": 37.23
+    "seconds": 34.78
    },
    "fixed_by_rework": true,
    "broken_by_rework": false
