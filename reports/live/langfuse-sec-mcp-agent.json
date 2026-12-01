@@ -1,46 +1,46 @@
 {
  "traces": 22,
- "observations": 240,
+ "observations": 235,
  "by_type": {
-  "GENERATION": 84,
-  "TOOL": 23,
-  "SPAN": 133
+  "GENERATION": 81,
+  "TOOL": 22,
+  "SPAN": 132
  },
  "top_names": {
-  "chat qwen2.5:3b": 84,
+  "chat qwen2.5:3b": 81,
   "tools/list": 44,
   "server/discover": 44,
   "agent.ask": 22,
-  "search_filings": 19,
-  "tool search_filings": 19,
+  "search_filings": 18,
+  "tool search_filings": 18,
   "score_transaction": 4,
   "tool score_transaction": 4
  },
  "sample_roots": [
   {
    "name": "agent.ask",
-   "startTime": "2026-11-30T21:33:16.801Z",
-   "latency": 107.678
+   "startTime": "2026-12-01T14:45:21.681Z",
+   "latency": 150.294
   },
   {
    "name": "agent.ask",
-   "startTime": "2026-11-30T21:31:36.592Z",
-   "latency": 100.202
+   "startTime": "2026-12-01T14:42:58.812Z",
+   "latency": 142.859
   },
   {
    "name": "agent.ask",
-   "startTime": "2026-11-30T21:30:08.561Z",
-   "latency": 88.023
+   "startTime": "2026-12-01T14:40:57.543Z",
+   "latency": 121.261
   },
   {
    "name": "agent.ask",
-   "startTime": "2026-11-30T21:28:10.029Z",
-   "latency": 118.52
+   "startTime": "2026-12-01T14:38:43.728Z",
+   "latency": 133.806
   },
   {
    "name": "agent.ask",
-   "startTime": "2026-11-30T21:27:42.859Z",
-   "latency": 27.169
+   "startTime": "2026-12-01T14:38:17.659Z",
+   "latency": 26.068
   }
  ]
 }

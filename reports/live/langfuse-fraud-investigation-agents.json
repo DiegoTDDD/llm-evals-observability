@@ -1,13 +1,13 @@
 {
  "traces": 62,
- "observations": 970,
+ "observations": 972,
  "by_type": {
-  "GENERATION": 109,
-  "SPAN": 522,
+  "GENERATION": 110,
+  "SPAN": 523,
   "TOOL": 339
  },
  "top_names": {
-  "chat qwen2.5:3b": 109,
+  "chat qwen2.5:3b": 110,
   "get_recent_activity": 101,
   "tool get_recent_activity": 101,
   "tools/list": 62,
@@ -18,29 +18,29 @@
  },
  "sample_roots": [
   {
+   "name": "graph.investigate",
+   "startTime": "2026-12-01T13:58:09.902Z",
+   "latency": 37.226
+  },
+  {
    "name": "single_agent.investigate",
-   "startTime": "2026-11-30T22:02:12.471Z",
-   "latency": 14.167
+   "startTime": "2026-12-01T13:57:54.848Z",
+   "latency": 15.053
   },
   {
    "name": "graph.investigate",
-   "startTime": "2026-11-30T22:01:31.920Z",
-   "latency": 40.55
+   "startTime": "2026-12-01T13:57:11.604Z",
+   "latency": 43.242
   },
   {
    "name": "single_agent.investigate",
-   "startTime": "2026-11-30T22:01:17.710Z",
-   "latency": 14.209
+   "startTime": "2026-12-01T13:56:56.800Z",
+   "latency": 14.803
   },
   {
    "name": "graph.investigate",
-   "startTime": "2026-11-30T22:00:33.272Z",
-   "latency": 44.436
-  },
-  {
-   "name": "single_agent.investigate",
-   "startTime": "2026-11-30T22:00:16.110Z",
-   "latency": 17.161
+   "startTime": "2026-12-01T13:56:10.091Z",
+   "latency": 46.706
   }
  ]
 }

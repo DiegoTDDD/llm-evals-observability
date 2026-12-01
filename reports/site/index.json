@@ -1,6 +1,6 @@
 {
- "spans": 1212,
- "generated": "2026-12-01 13:28 UTC",
+ "spans": 1207,
+ "generated": "2026-12-01 14:48 UTC",
  "models": [
   "qwen2.5:3b"
  ],
@@ -10,27 +10,27 @@
    "run": "graph.investigate",
    "calls": 30,
    "errors": 0,
-   "p50": 29.241,
-   "p95": 63.686,
-   "total_seconds": 973.2
+   "p50": 30.568,
+   "p95": 67.359,
+   "total_seconds": 1037.6
   },
   {
    "service": "fraud-investigation-agents",
    "run": "single_agent.investigate",
    "calls": 30,
    "errors": 0,
-   "p50": 15.722,
-   "p95": 19.384,
-   "total_seconds": 482.8
+   "p50": 17.02,
+   "p95": 20.553,
+   "total_seconds": 504.8
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
    "calls": 22,
    "errors": 0,
-   "p50": 141.559,
-   "p95": 290.469,
-   "total_seconds": 3554.0
+   "p50": 157.0,
+   "p95": 368.765,
+   "total_seconds": 4230.1
   }
  ],
  "llm": [
@@ -39,9 +39,9 @@
    "step": "Plan",
    "calls": 30,
    "errors": 0,
-   "p50": 12.016,
-   "p95": 16.309,
-   "total_seconds": 368.5,
+   "p50": 13.208,
+   "p95": 17.476,
+   "total_seconds": 394.8,
    "input_tokens": 5592,
    "output_tokens": 5061
   },
@@ -50,33 +50,33 @@
    "step": "Report",
    "calls": 80,
    "errors": 0,
-   "p50": 13.351,
-   "p95": 19.367,
-   "total_seconds": 1085.5,
+   "p50": 14.037,
+   "p95": 20.532,
+   "total_seconds": 1145.5,
    "input_tokens": 39528,
    "output_tokens": 11474
   },
   {
    "service": "sec-mcp-agent",
    "step": "AnswerDraft",
-   "calls": 38,
+   "calls": 37,
    "errors": 0,
-   "p50": 40.779,
-   "p95": 121.372,
-   "total_seconds": 2120.9,
-   "input_tokens": 51935,
-   "output_tokens": 11061
+   "p50": 49.721,
+   "p95": 158.656,
+   "total_seconds": 2811.2,
+   "input_tokens": 48911,
+   "output_tokens": 13305
   },
   {
    "service": "sec-mcp-agent",
    "step": "tool round",
-   "calls": 46,
+   "calls": 44,
    "errors": 0,
-   "p50": 21.755,
-   "p95": 72.761,
-   "total_seconds": 1432.6,
-   "input_tokens": 54098,
-   "output_tokens": 5294
+   "p50": 25.262,
+   "p95": 94.032,
+   "total_seconds": 1418.4,
+   "input_tokens": 48890,
+   "output_tokens": 5298
   }
  ],
  "tools": [
@@ -85,31 +85,31 @@
    "calls": 64,
    "errors": 0,
    "p50": 0.009,
-   "p95": 0.015,
+   "p95": 0.014,
    "total_seconds": 0.6
   },
   {
    "tool": "get_recent_activity",
    "calls": 101,
    "errors": 0,
-   "p50": 0.003,
-   "p95": 0.008,
-   "total_seconds": 0.4
+   "p50": 0.004,
+   "p95": 0.009,
+   "total_seconds": 0.5
   },
   {
    "tool": "get_card_profile",
    "calls": 60,
    "errors": 0,
    "p50": 0.006,
-   "p95": 0.007,
+   "p95": 0.008,
    "total_seconds": 0.3
   },
   {
    "tool": "search_filings",
-   "calls": 19,
+   "calls": 18,
    "errors": 2,
-   "p50": 0.016,
-   "p95": 0.02,
+   "p50": 0.013,
+   "p95": 0.029,
    "total_seconds": 0.3
   },
   {
@@ -117,15 +117,15 @@
    "calls": 60,
    "errors": 0,
    "p50": 0.003,
-   "p95": 0.004,
+   "p95": 0.005,
    "total_seconds": 0.2
   },
   {
    "tool": "get_last_location",
    "calls": 58,
    "errors": 0,
-   "p50": 0.001,
-   "p95": 0.005,
+   "p50": 0.002,
+   "p95": 0.006,
    "total_seconds": 0.2
   }
  ],
@@ -138,69 +138,69 @@
   {
    "tool": "search_filings",
    "error": "Error executing tool search_filings: 'SBUX' is not in the index. Companies: AAPL (Apple Inc.), AMZN (Amazon Com Inc), BA (Boeing Co), BAC (Bank Of America Corp ",
-   "arguments": "{\"query\": \"coffee bean prices\", \"ticker\": \"SBUX\"}"
+   "arguments": "{\"ticker\": \"SBUX\", \"query\": \"coffee bean prices\"}"
   }
  ],
  "slowest": [
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 318.8,
-   "what": "What does Boeing say about 737 production and quality?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 290.5,
+   "seconds": 371.4,
    "what": "What does Pfizer say about patent expirations and loss of exclusivity?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 238.1,
-   "what": "How many associates does Walmart employ?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 220.9,
-   "what": "How does JPMorgan Chase describe its cybersecurity risk?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 203.7,
-   "what": "What does Chevron say about the volatility of crude oil prices?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 201.5,
+   "seconds": 368.8,
    "what": "What risks does Microsoft describe related to artificial intelligence?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 175.2,
-   "what": "How could climate change regulation affect Exxon Mobil's business, according to its 10-K?"
+   "seconds": 357.0,
+   "what": "What does UnitedHealth Group say about medical cost trends?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 168.1,
-   "what": "How does Coca-Cola describe its operating segments?"
+   "seconds": 317.0,
+   "what": "What does Meta say about privacy and data protection regulation?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 167.5,
+   "seconds": 263.4,
    "what": "What does Visa say about interchange fee regulation or litigation?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 160.9,
-   "what": "What does Apple say about its reliance on outsourcing partners to manufacture its products?"
+   "seconds": 248.9,
+   "what": "What does Boeing say about 737 production and quality?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 245.3,
+   "what": "What does Chevron say about the volatility of crude oil prices?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 232.9,
+   "what": "What risks does Tesla describe about ramping up vehicle production?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 213.1,
+   "what": "How could climate change regulation affect Exxon Mobil's business, according to its 10-K?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 204.4,
+   "what": "How does Coca-Cola describe its operating segments?"
   }
  ]
 }
