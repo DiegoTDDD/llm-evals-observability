@@ -175,11 +175,16 @@ jobs:
           git add reports/ README.md
           git commit -m "Live run ${{ github.run_id }}" || exit 0
           git pull --rebase && git push
+      # One Pages artifact per attempt: a rerun's upload would otherwise sit next to the first
+      # attempt's "github-pages" and deploy-pages refuses two artifacts of the same name.
       - uses: actions/upload-pages-artifact@v5
         with:
           path: reports/site
+          name: github-pages-${{ github.run_attempt }}
       - id: deploy
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
       - name: Gate end-to-end metrics
         run: |
           if [ -f baselines/live.json ]; then

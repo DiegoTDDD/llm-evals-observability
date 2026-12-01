@@ -17,6 +17,10 @@ fix, and the evidence. Newest first.
 - **Fix:** each project job deletes both kinds of stale file before it starts and collects
   results only when its eval step succeeded; publish checks out the newest `main` (history.jsonl
   replaces a rerun's entry); the Ollama install script download is retried.
+- **Verified:** rerunning the publish job of run 46656921226 committed on top of the newest main
+  without a conflict, and replaced the run's history entry instead of adding a second. It then
+  failed at the Pages deploy: a rerun's Pages artifact had the same name as the first attempt's.
+  The artifact is now named per attempt.
 - **Repair:** run 46506619821 republished from its second attempt's artifacts: fraud graph 83%
   pattern accuracy, single agent 40%, rules 80%, 90% of graph summaries faithful.
 
