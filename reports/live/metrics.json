@@ -1,12 +1,12 @@
 {
  "sec_mcp_agent": {
-  "pass_rate": 0.636,
-  "filings_pass_rate": 0.625,
-  "grounded_rate": 0.625,
-  "out_of_scope_pass_rate": 0.5,
+  "pass_rate": 0.773,
+  "filings_pass_rate": 0.75,
+  "grounded_rate": 0.75,
+  "out_of_scope_pass_rate": 1.0,
   "fraud_exact_arguments_rate": 0.75,
   "errors": 0,
-  "faithful_rate": 0.909,
+  "faithful_rate": 0.955,
   "verdict_mismatches": 0
  },
  "fraud_agents": {

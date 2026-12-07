@@ -1,6 +1,6 @@
 {
- "spans": 1212,
- "generated": "2026-12-01 17:58 UTC",
+ "spans": 1207,
+ "generated": "2026-12-07 21:43 UTC",
  "models": [
   "qwen2.5:3b"
  ],
@@ -10,27 +10,27 @@
    "run": "graph.investigate",
    "calls": 30,
    "errors": 0,
-   "p50": 29.407,
-   "p95": 64.066,
-   "total_seconds": 978.0
+   "p50": 28.838,
+   "p95": 62.512,
+   "total_seconds": 959.8
   },
   {
    "service": "fraud-investigation-agents",
    "run": "single_agent.investigate",
    "calls": 30,
    "errors": 0,
-   "p50": 15.744,
-   "p95": 19.385,
-   "total_seconds": 483.2
+   "p50": 15.296,
+   "p95": 19.164,
+   "total_seconds": 473.4
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
    "calls": 22,
    "errors": 0,
-   "p50": 140.376,
-   "p95": 266.96,
-   "total_seconds": 3405.7
+   "p50": 93.149,
+   "p95": 186.81,
+   "total_seconds": 2320.5
   }
  ],
  "llm": [
@@ -39,9 +39,9 @@
    "step": "Plan",
    "calls": 30,
    "errors": 0,
-   "p50": 12.182,
-   "p95": 16.435,
-   "total_seconds": 370.8,
+   "p50": 11.954,
+   "p95": 16.04,
+   "total_seconds": 364.9,
    "input_tokens": 5592,
    "output_tokens": 5061
   },
@@ -50,33 +50,33 @@
    "step": "Report",
    "calls": 80,
    "errors": 0,
-   "p50": 13.459,
-   "p95": 19.367,
-   "total_seconds": 1088.4,
+   "p50": 13.203,
+   "p95": 19.143,
+   "total_seconds": 1066.4,
    "input_tokens": 39528,
    "output_tokens": 11474
   },
   {
    "service": "sec-mcp-agent",
    "step": "AnswerDraft",
-   "calls": 38,
+   "calls": 37,
    "errors": 0,
-   "p50": 42.242,
-   "p95": 112.861,
-   "total_seconds": 2005.9,
-   "input_tokens": 51935,
-   "output_tokens": 11061
+   "p50": 26.783,
+   "p95": 82.355,
+   "total_seconds": 1486.1,
+   "input_tokens": 48911,
+   "output_tokens": 13305
   },
   {
    "service": "sec-mcp-agent",
    "step": "tool round",
-   "calls": 46,
+   "calls": 44,
    "errors": 0,
-   "p50": 21.821,
-   "p95": 71.825,
-   "total_seconds": 1399.3,
-   "input_tokens": 54098,
-   "output_tokens": 5294
+   "p50": 16.836,
+   "p95": 53.506,
+   "total_seconds": 833.9,
+   "input_tokens": 48890,
+   "output_tokens": 5298
   }
  ],
  "tools": [
@@ -85,16 +85,16 @@
    "calls": 64,
    "errors": 0,
    "p50": 0.009,
-   "p95": 0.013,
-   "total_seconds": 0.6
+   "p95": 0.012,
+   "total_seconds": 0.5
   },
   {
    "tool": "get_recent_activity",
    "calls": 101,
    "errors": 0,
    "p50": 0.003,
-   "p95": 0.009,
-   "total_seconds": 0.5
+   "p95": 0.008,
+   "total_seconds": 0.4
   },
   {
    "tool": "get_card_profile",
@@ -106,10 +106,10 @@
   },
   {
    "tool": "search_filings",
-   "calls": 19,
+   "calls": 18,
    "errors": 2,
-   "p50": 0.015,
-   "p95": 0.022,
+   "p50": 0.012,
+   "p95": 0.017,
    "total_seconds": 0.3
   },
   {
@@ -117,15 +117,15 @@
    "calls": 60,
    "errors": 0,
    "p50": 0.003,
-   "p95": 0.004,
+   "p95": 0.005,
    "total_seconds": 0.2
   },
   {
    "tool": "get_last_location",
    "calls": 58,
    "errors": 0,
-   "p50": 0.003,
-   "p95": 0.006,
+   "p50": 0.001,
+   "p95": 0.005,
    "total_seconds": 0.2
   }
  ],
@@ -145,62 +145,62 @@
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 293.8,
-   "what": "What does Boeing say about 737 production and quality?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 267.0,
+   "seconds": 194.6,
    "what": "What does Pfizer say about patent expirations and loss of exclusivity?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 240.5,
-   "what": "How many associates does Walmart employ?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 213.7,
-   "what": "How does JPMorgan Chase describe its cybersecurity risk?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 192.4,
-   "what": "What does Chevron say about the volatility of crude oil prices?"
-  },
-  {
-   "service": "sec-mcp-agent",
-   "run": "agent.ask",
-   "seconds": 186.3,
+   "seconds": 186.8,
    "what": "What risks does Microsoft describe related to artificial intelligence?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 165.9,
-   "what": "How could climate change regulation affect Exxon Mobil's business, according to its 10-K?"
+   "seconds": 186.0,
+   "what": "What does UnitedHealth Group say about medical cost trends?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 163.9,
+   "seconds": 167.8,
+   "what": "What does Meta say about privacy and data protection regulation?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 140.7,
+   "what": "What does Boeing say about 737 production and quality?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 138.9,
    "what": "What does Visa say about interchange fee regulation or litigation?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 162.6,
-   "what": "What does Apple say about its reliance on outsourcing partners to manufacture its products?"
+   "seconds": 133.8,
+   "what": "What does Chevron say about the volatility of crude oil prices?"
   },
   {
    "service": "sec-mcp-agent",
    "run": "agent.ask",
-   "seconds": 160.8,
+   "seconds": 125.6,
+   "what": "What risks does Tesla describe about ramping up vehicle production?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 117.7,
    "what": "How does Coca-Cola describe its operating segments?"
+  },
+  {
+   "service": "sec-mcp-agent",
+   "run": "agent.ask",
+   "seconds": 117.1,
+   "what": "How could climate change regulation affect Exxon Mobil's business, according to its 10-K?"
   }
  ]
 }
