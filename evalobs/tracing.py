@@ -57,6 +57,8 @@ class JsonlSpanExporter(SpanExporter):
 
 def span_to_dict(s: ReadableSpan) -> dict[str, Any]:
     ctx = s.get_span_context()
+    if ctx is None or s.start_time is None:  # only a span that was never started lacks these
+        raise ValueError(f"span {s.name!r} has no context or start time")
     return {
         "name": s.name,
         "trace_id": format(ctx.trace_id, "032x"),

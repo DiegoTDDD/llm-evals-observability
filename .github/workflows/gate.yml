@@ -20,6 +20,8 @@ jobs:
       - run: pip install -r requirements.txt -r requirements-dev.txt
       - name: Lint and unit tests
         run: ruff check . && ruff format --check . && pytest -q -p anyio
+      - name: Type check
+        run: mypy
       - name: Offline evals
         run: python scripts/run_offline.py --out reports/offline.json
       - name: Gate against baselines/offline.json

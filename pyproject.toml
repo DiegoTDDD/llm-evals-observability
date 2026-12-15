@@ -21,6 +21,21 @@ include = ["evalobs*"]
 testpaths = ["tests"]
 pythonpath = [".", "tests"]
 
+[tool.mypy]
+python_version = "3.11"
+files = ["evalobs", "scripts"]
+explicit_package_bases = true
+ignore_missing_imports = true
+check_untyped_defs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+
+# The patching ignores are needed when the measured projects are installed (live runs) and
+# unused when they are not (this gate), so they are not reported as unused here.
+[[tool.mypy.overrides]]
+module = "evalobs.instrument_run"
+warn_unused_ignores = false
+
 [tool.ruff]
 # The pip-audit script is shared unchanged by every repository's security workflow.
 extend-exclude = [".github/scripts"]

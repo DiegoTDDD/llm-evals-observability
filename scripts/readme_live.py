@@ -130,9 +130,12 @@ def langfuse_text(res: dict) -> tuple[str, str]:
 
 def render(runs: list[dict], model: str) -> str:
     """The section: each project's latest finished run, then every run."""
-    latest = {p: latest_with(runs, p) for p in (SEC, FRAUD)}
-    if not all(latest.values()):
-        raise SystemExit("no finished run for one of the projects yet: nothing to publish")
+    latest: dict[str, dict] = {}
+    for p in (SEC, FRAUD):
+        run = latest_with(runs, p)
+        if run is None:
+            raise SystemExit("no finished run for one of the projects yet: nothing to publish")
+        latest[p] = run
     res = {p: latest[p]["projects"][p] for p in (SEC, FRAUD)}
     lf = {p: langfuse_text(res[p]) for p in (SEC, FRAUD)}
     lines = [
