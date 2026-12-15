@@ -7,3 +7,4 @@ data/
 models/
 tests/.spans.test.jsonl
 reports/offline.json
+.coverage
