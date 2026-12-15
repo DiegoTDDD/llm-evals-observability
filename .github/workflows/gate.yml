@@ -19,7 +19,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt -r requirements-dev.txt
       - name: Lint and unit tests
-        run: ruff check . && ruff format --check . && pytest -q -p anyio
+        run: ruff check . && ruff format --check . && pytest -q -p anyio --cov --cov-report=term
       - name: Type check
         run: mypy
       - name: Offline evals
