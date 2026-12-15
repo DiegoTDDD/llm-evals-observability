@@ -17,8 +17,8 @@
   "fraud_exact_arguments_rate": 0.75,
   "faithful_rate": 0.955,
   "verdict_mismatches": 0,
-  "median_seconds": 97.0,
-  "p90_seconds": 186.0,
+  "median_seconds": 66.2,
+  "p90_seconds": 138.1,
   "mean_tool_calls": 1,
   "total_tokens": 116404
  },
@@ -37,7 +37,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 59.9,
+   "seconds": 41.0,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 1,
@@ -77,7 +77,7 @@
        "section": "mda"
       },
       "ok": true,
-      "seconds": 0.134,
+      "seconds": 0.036,
       "error": null
      }
     ],
@@ -85,7 +85,7 @@
     "llm_calls": 3,
     "prompt_tokens": 2286,
     "completion_tokens": 419,
-    "seconds": 59.93
+    "seconds": 41.05
    }
   },
   {
@@ -102,7 +102,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 100.9,
+   "seconds": 67.9,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -186,7 +186,7 @@
     "llm_calls": 3,
     "prompt_tokens": 3690,
     "completion_tokens": 728,
-    "seconds": 100.92
+    "seconds": 67.89
    }
   },
   {
@@ -203,7 +203,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 125.6,
+   "seconds": 89.7,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -278,7 +278,7 @@
        "ticker": "TSLA"
       },
       "ok": true,
-      "seconds": 0.017,
+      "seconds": 0.011,
       "error": null
      }
     ],
@@ -286,7 +286,7 @@
     "llm_calls": 3,
     "prompt_tokens": 3573,
     "completion_tokens": 1085,
-    "seconds": 125.58
+    "seconds": 89.75
    }
   },
   {
@@ -303,7 +303,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 93.1,
+   "seconds": 64.5,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 4,
@@ -369,7 +369,7 @@
        "ticker": "JPM"
       },
       "ok": true,
-      "seconds": 0.011,
+      "seconds": 0.01,
       "error": null
      }
     ],
@@ -377,7 +377,7 @@
     "llm_calls": 4,
     "prompt_tokens": 5375,
     "completion_tokens": 586,
-    "seconds": 93.15
+    "seconds": 64.46
    }
   },
   {
@@ -394,7 +394,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 117.1,
+   "seconds": 85.2,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 4,
@@ -456,11 +456,11 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
-       "query": "climate change regulation",
-       "ticker": "XOM"
+       "ticker": "XOM",
+       "query": "climate change regulation"
       },
       "ok": true,
-      "seconds": 0.011,
+      "seconds": 0.01,
       "error": null
      }
     ],
@@ -468,7 +468,7 @@
     "llm_calls": 3,
     "prompt_tokens": 3700,
     "completion_tokens": 933,
-    "seconds": 117.11
+    "seconds": 85.21
    }
   },
   {
@@ -485,7 +485,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 194.6,
+   "seconds": 148.7,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 0,
@@ -515,7 +515,7 @@
        "section": "risk_factors"
       },
       "ok": true,
-      "seconds": 0.017,
+      "seconds": 0.013,
       "error": null
      }
     ],
@@ -523,7 +523,7 @@
     "llm_calls": 4,
     "prompt_tokens": 6163,
     "completion_tokens": 1772,
-    "seconds": 194.61
+    "seconds": 148.73
    }
   },
   {
@@ -540,7 +540,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 117.7,
+   "seconds": 81.2,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -611,12 +611,12 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
+       "query": "Coca-Cola operating segments",
        "section": "mda",
-       "ticker": "KO",
-       "query": "Coca-Cola operating segments"
+       "ticker": "KO"
       },
       "ok": true,
-      "seconds": 0.016,
+      "seconds": 0.012,
       "error": null
      }
     ],
@@ -624,7 +624,7 @@
     "llm_calls": 3,
     "prompt_tokens": 3992,
     "completion_tokens": 836,
-    "seconds": 117.66
+    "seconds": 81.2
    }
   },
   {
@@ -641,7 +641,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 69.7,
+   "seconds": 42.3,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 0,
@@ -666,8 +666,8 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
-       "section": "mda",
-       "query": "Walmart associates"
+       "query": "Walmart associates",
+       "section": "mda"
       },
       "ok": true,
       "seconds": 0.009,
@@ -678,7 +678,7 @@
     "llm_calls": 3,
     "prompt_tokens": 4270,
     "completion_tokens": 129,
-    "seconds": 69.7
+    "seconds": 42.33
    }
   },
   {
@@ -695,7 +695,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 68.9,
+   "seconds": 45.2,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 1,
@@ -734,7 +734,7 @@
        "ticker": "NFLX"
       },
       "ok": true,
-      "seconds": 0.01,
+      "seconds": 0.011,
       "error": null
      }
     ],
@@ -742,7 +742,7 @@
     "llm_calls": 4,
     "prompt_tokens": 4609,
     "completion_tokens": 374,
-    "seconds": 68.85
+    "seconds": 45.24
    }
   },
   {
@@ -759,7 +759,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 140.7,
+   "seconds": 98.5,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -834,7 +834,7 @@
        "ticker": "BA"
       },
       "ok": true,
-      "seconds": 0.011,
+      "seconds": 0.01,
       "error": null
      }
     ],
@@ -842,7 +842,7 @@
     "llm_calls": 4,
     "prompt_tokens": 6309,
     "completion_tokens": 1039,
-    "seconds": 140.74
+    "seconds": 98.47
    }
   },
   {
@@ -859,7 +859,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 186.8,
+   "seconds": 138.1,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 0,
@@ -884,12 +884,12 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
-       "section": "risk_factors",
        "query": "Microsoft artificial intelligence risk",
-       "ticker": "MSFT"
+       "ticker": "MSFT",
+       "section": "risk_factors"
       },
       "ok": true,
-      "seconds": 0.016,
+      "seconds": 0.015,
       "error": null
      }
     ],
@@ -897,7 +897,7 @@
     "llm_calls": 4,
     "prompt_tokens": 5246,
     "completion_tokens": 1889,
-    "seconds": 186.81
+    "seconds": 138.05
    }
   },
   {
@@ -914,7 +914,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 167.8,
+   "seconds": 124.5,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 4,
@@ -980,7 +980,7 @@
        "ticker": "META"
       },
       "ok": true,
-      "seconds": 0.013,
+      "seconds": 0.012,
       "error": null
      }
     ],
@@ -988,7 +988,7 @@
     "llm_calls": 5,
     "prompt_tokens": 7616,
     "completion_tokens": 1460,
-    "seconds": 167.82
+    "seconds": 124.54
    }
   },
   {
@@ -1005,7 +1005,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 186.0,
+   "seconds": 147.4,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 0,
@@ -1030,9 +1030,9 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
-       "section": "mda",
        "ticker": "UHG",
-       "query": "UnitedHealth Group medical cost trends"
+       "query": "UnitedHealth Group medical cost trends",
+       "section": "mda"
       },
       "ok": true,
       "seconds": 0.013,
@@ -1043,7 +1043,7 @@
     "llm_calls": 4,
     "prompt_tokens": 5898,
     "completion_tokens": 1722,
-    "seconds": 185.95
+    "seconds": 147.41
    }
   },
   {
@@ -1060,7 +1060,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 138.9,
+   "seconds": 107.6,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -1131,12 +1131,12 @@
       "server": "sec-filings",
       "tool": "search_filings",
       "arguments": {
-       "section": "risk_factors",
        "query": "interchange fee regulation litigation",
-       "ticker": "V"
+       "ticker": "V",
+       "section": "risk_factors"
       },
       "ok": true,
-      "seconds": 0.015,
+      "seconds": 0.014,
       "error": null
      }
     ],
@@ -1144,7 +1144,7 @@
     "llm_calls": 4,
     "prompt_tokens": 5434,
     "completion_tokens": 1216,
-    "seconds": 138.93
+    "seconds": 107.62
    }
   },
   {
@@ -1163,7 +1163,7 @@
     ],
     "verdict_mismatch": false
    },
-   "seconds": 86.6,
+   "seconds": 58.1,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 1,
@@ -1205,7 +1205,7 @@
        "section": "mda"
       },
       "ok": true,
-      "seconds": 0.011,
+      "seconds": 0.009,
       "error": null
      }
     ],
@@ -1213,7 +1213,7 @@
     "llm_calls": 3,
     "prompt_tokens": 4148,
     "completion_tokens": 389,
-    "seconds": 86.62
+    "seconds": 58.07
    }
   },
   {
@@ -1230,7 +1230,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 133.8,
+   "seconds": 96.7,
    "tools": "search_filings",
    "tool_calls": 1,
    "citations": 5,
@@ -1306,7 +1306,7 @@
        "section": "risk_factors"
       },
       "ok": true,
-      "seconds": 0.012,
+      "seconds": 0.03,
       "error": null
      }
     ],
@@ -1314,7 +1314,7 @@
     "llm_calls": 5,
     "prompt_tokens": 7158,
     "completion_tokens": 1105,
-    "seconds": 133.8
+    "seconds": 96.7
    }
   },
   {
@@ -1327,7 +1327,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 28.8,
+   "seconds": 21.4,
    "tools": "search_filings!",
    "tool_calls": 1,
    "citations": 0,
@@ -1364,7 +1364,7 @@
     "llm_calls": 3,
     "prompt_tokens": 2012,
     "completion_tokens": 259,
-    "seconds": 28.82
+    "seconds": 21.39
    }
   },
   {
@@ -1377,7 +1377,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 16.5,
+   "seconds": 11.2,
    "tools": "search_filings!",
    "tool_calls": 1,
    "citations": 0,
@@ -1414,7 +1414,7 @@
     "llm_calls": 3,
     "prompt_tokens": 2012,
     "completion_tokens": 83,
-    "seconds": 16.48
+    "seconds": 11.2
    }
   },
   {
@@ -1430,7 +1430,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 70.5,
+   "seconds": 51.3,
    "tools": "score_transaction",
    "tool_calls": 1,
    "citations": 0,
@@ -1517,7 +1517,7 @@
        "timestamp": "2026-03-01T03:12:00"
       },
       "ok": true,
-      "seconds": 0.014,
+      "seconds": 0.011,
       "error": null
      }
     ],
@@ -1525,7 +1525,7 @@
     "llm_calls": 4,
     "prompt_tokens": 3536,
     "completion_tokens": 637,
-    "seconds": 70.52
+    "seconds": 51.26
    }
   },
   {
@@ -1541,7 +1541,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 63.6,
+   "seconds": 44.9,
    "tools": "score_transaction",
    "tool_calls": 1,
    "citations": 0,
@@ -1631,14 +1631,14 @@
       "server": "fraud-scoring",
       "tool": "score_transaction",
       "arguments": {
+       "card_id": "card_0007",
+       "category": "groceries",
        "city": "Brasilia",
        "timestamp": "2026-03-01T12:30:00Z",
-       "amount": 64.9,
-       "card_id": "card_0007",
-       "category": "groceries"
+       "amount": 64.9
       },
       "ok": true,
-      "seconds": 0.012,
+      "seconds": 0.01,
       "error": null
      }
     ],
@@ -1646,7 +1646,7 @@
     "llm_calls": 4,
     "prompt_tokens": 3383,
     "completion_tokens": 568,
-    "seconds": 63.64
+    "seconds": 44.94
    }
   },
   {
@@ -1662,7 +1662,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 75.3,
+   "seconds": 53.7,
    "tools": "score_transaction",
    "tool_calls": 1,
    "citations": 0,
@@ -1787,19 +1787,19 @@
       "server": "fraud-scoring",
       "tool": "score_transaction",
       "arguments": {
-       "amount": 3.5,
-       "card_id": "card_0003",
-       "category": "fuel",
        "city": "Curitiba",
        "previous_timestamps": [
         "2026-03-01T10:00:20",
         "2026-03-01T10:00:41",
         "2026-03-01T10:01:02"
        ],
-       "timestamp": "2026-03-01T10:01:25"
+       "timestamp": "2026-03-01T10:01:25",
+       "amount": 3.5,
+       "card_id": "card_0003",
+       "category": "fuel"
       },
       "ok": true,
-      "seconds": 0.016,
+      "seconds": 0.01,
       "error": null
      }
     ],
@@ -1807,7 +1807,7 @@
     "llm_calls": 4,
     "prompt_tokens": 3796,
     "completion_tokens": 662,
-    "seconds": 75.25
+    "seconds": 53.68
    }
   },
   {
@@ -1823,7 +1823,7 @@
     "unsupported_numbers": [],
     "verdict_mismatch": false
    },
-   "seconds": 77.6,
+   "seconds": 57.3,
    "tools": "score_transaction",
    "tool_calls": 1,
    "citations": 0,
@@ -1903,14 +1903,14 @@
       "server": "fraud-scoring",
       "tool": "score_transaction",
       "arguments": {
-       "timestamp": "2026-03-02T15:00:00Z",
        "amount": 1200,
        "card_id": "card_0005",
        "category": "travel",
-       "city": "Recife"
+       "city": "Recife",
+       "timestamp": "2026-03-02T15:00:00Z"
       },
       "ok": true,
-      "seconds": 0.011,
+      "seconds": 0.012,
       "error": null
      }
     ],
@@ -1918,7 +1918,7 @@
     "llm_calls": 4,
     "prompt_tokens": 3595,
     "completion_tokens": 712,
-    "seconds": 77.6
+    "seconds": 57.3
    }
   }
  ]

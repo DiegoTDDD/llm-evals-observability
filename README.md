@@ -104,7 +104,7 @@ Latest live results, qwen2.5:3b on CPU-only runners, both projects' own eval scr
 
 | | sec-mcp-agent | fraud-investigation-agents |
 | --- | --- | --- |
-| Run | [47917582159](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/47917582159) (2026-12-07) | [47917582159](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/47917582159) (2026-12-07) |
+| Run | [49459502225](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/49459502225) (2026-12-15) | [49459502225](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/49459502225) (2026-12-15) |
 | Project version | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) |
 | End-to-end | 17 of 22 questions passed | graph 83% pattern accuracy (single agent 40%, rules 80%) |
 | Text that states only what the tools returned (the projects' own checks) | 21 of 22 answers | graph 90% of summaries (single agent 50%) |
@@ -124,6 +124,7 @@ Every live run, model at temperature 0. Rows with the same project version diffe
 | [46656921226](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46656921226) | 2026-12-01 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 17/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
 | [46696690814](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/46696690814) | 2026-12-01 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 14/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
 | [47917582159](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/47917582159) | 2026-12-07 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 17/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
+| [49459502225](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/49459502225) | 2026-12-15 | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | 17/22 | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) | 83% | 40% | 80% |
 <!-- LIVE:END -->
 
 ## Run it

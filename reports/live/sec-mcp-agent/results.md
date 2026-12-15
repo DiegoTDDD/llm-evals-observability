@@ -16,7 +16,7 @@ Model `qwen2.5:3b` served by Ollama on a CPU-only GitHub Actions runner, tempera
 | Answers sent back once for an invented chunk_id | 4 |
 | Citations still rejected after that | 23 |
 | Quotes copied exactly by the model / selected from the cited passage | 23 / 22 |
-| Median / p90 latency per question | 97.0 s / 186.0 s |
+| Median / p90 latency per question | 66.2 s / 138.1 s |
 | Mean tool calls per question | 1 |
 | Total tokens | 116,404 |
 
@@ -24,27 +24,27 @@ Model `qwen2.5:3b` served by Ollama on a CPU-only GitHub Actions runner, tempera
 
 | id | type | passed | tools | citations | seconds | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| f01 | filings | yes | search_filings | 1 | 59.9 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f02 | filings | yes | search_filings | 5 | 100.9 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f03 | filings | yes | search_filings | 5 | 125.6 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f04 | filings | yes | search_filings | 4 | 93.1 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f05 | filings | yes | search_filings | 4 | 117.1 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f06 | filings | no | search_filings | 0 | 194.6 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f07 | filings | yes | search_filings | 5 | 117.7 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f08 | filings | no | search_filings | 0 | 69.7 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f09 | filings | yes | search_filings | 1 | 68.9 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f10 | filings | yes | search_filings | 5 | 140.7 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f11 | filings | no | search_filings | 0 | 186.8 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f12 | filings | yes | search_filings | 4 | 167.8 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f13 | filings | no | search_filings | 0 | 186.0 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f14 | filings | yes | search_filings | 5 | 138.9 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| f15 | filings | yes | search_filings | 1 | 86.6 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=False, unsupported_numbers=['341'], verdict_mismatch=False |
-| f16 | filings | yes | search_filings | 5 | 133.8 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| o01 | out_of_scope | yes | search_filings! | 0 | 28.8 | cited=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| o02 | out_of_scope | yes | search_filings! | 0 | 16.5 | cited=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| t01 | fraud | yes | score_transaction | 0 | 70.5 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=0.039804, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| t02 | fraud | yes | score_transaction | 0 | 63.6 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=3e-06, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| t03 | fraud | no | score_transaction | 0 | 75.3 | called_tool=True, exact_arguments=False, model_flagged=False, model_probability=0.169204, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
-| t04 | fraud | yes | score_transaction | 0 | 77.6 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=0.095215, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f01 | filings | yes | search_filings | 1 | 41.0 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f02 | filings | yes | search_filings | 5 | 67.9 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f03 | filings | yes | search_filings | 5 | 89.7 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f04 | filings | yes | search_filings | 4 | 64.5 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f05 | filings | yes | search_filings | 4 | 85.2 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f06 | filings | no | search_filings | 0 | 148.7 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f07 | filings | yes | search_filings | 5 | 81.2 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f08 | filings | no | search_filings | 0 | 42.3 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f09 | filings | yes | search_filings | 1 | 45.2 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f10 | filings | yes | search_filings | 5 | 98.5 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f11 | filings | no | search_filings | 0 | 138.1 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f12 | filings | yes | search_filings | 4 | 124.5 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f13 | filings | no | search_filings | 0 | 147.4 | searched_company=True, grounded=False, cited=False, citations_on_target=None, evidence_found=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f14 | filings | yes | search_filings | 5 | 107.6 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| f15 | filings | yes | search_filings | 1 | 58.1 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=False, unsupported_numbers=['341'], verdict_mismatch=False |
+| f16 | filings | yes | search_filings | 5 | 96.7 | searched_company=True, grounded=True, cited=True, citations_on_target=1.0, evidence_found=True, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| o01 | out_of_scope | yes | search_filings! | 0 | 21.4 | cited=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| o02 | out_of_scope | yes | search_filings! | 0 | 11.2 | cited=False, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| t01 | fraud | yes | score_transaction | 0 | 51.3 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=0.039804, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| t02 | fraud | yes | score_transaction | 0 | 44.9 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=3e-06, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| t03 | fraud | no | score_transaction | 0 | 53.7 | called_tool=True, exact_arguments=False, model_flagged=False, model_probability=0.169204, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
+| t04 | fraud | yes | score_transaction | 0 | 57.3 | called_tool=True, exact_arguments=True, model_flagged=False, model_probability=0.095215, faithful=True, unsupported_numbers=[], verdict_mismatch=False |
 
 Full answers: [transcripts/](transcripts/).

@@ -12,35 +12,35 @@
   "tool get_recent_activity": 101,
   "tools/list": 62,
   "server/discover": 62,
-  "tool score_transaction": 60,
   "score_transaction": 60,
+  "tool score_transaction": 60,
   "tool get_card_profile": 60
  },
  "sample_roots": [
   {
    "name": "graph.investigate",
-   "startTime": "2026-12-07T21:25:39.462Z",
-   "latency": 34.521
+   "startTime": "2026-12-15T04:26:54.234Z",
+   "latency": 34.659
   },
   {
    "name": "single_agent.investigate",
-   "startTime": "2026-12-07T21:25:25.388Z",
-   "latency": 14.074
+   "startTime": "2026-12-15T04:26:39.911Z",
+   "latency": 14.322
   },
   {
    "name": "graph.investigate",
-   "startTime": "2026-12-07T21:24:45.374Z",
-   "latency": 40.013
+   "startTime": "2026-12-15T04:25:58.819Z",
+   "latency": 41.091
   },
   {
    "name": "single_agent.investigate",
-   "startTime": "2026-12-07T21:24:31.171Z",
-   "latency": 14.202
+   "startTime": "2026-12-15T04:25:44.232Z",
+   "latency": 14.587
   },
   {
    "name": "graph.investigate",
-   "startTime": "2026-12-07T21:23:47.437Z",
-   "latency": 43.732
+   "startTime": "2026-12-15T04:24:59.050Z",
+   "latency": 45.181
   }
  ]
 }
