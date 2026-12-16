@@ -131,7 +131,7 @@ Every live run, model at temperature 0. Rows with the same project version diffe
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-pytest -q -p anyio                                     # 23 tests
+pytest -q -p anyio                                     # 30 tests
 python scripts/run_offline.py                          # reports/offline.json
 python scripts/gate.py reports/offline.json baselines/offline.json
 
