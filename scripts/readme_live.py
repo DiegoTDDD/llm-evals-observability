@@ -56,6 +56,9 @@ def project_results(live: Path, metrics: dict, baseline: dict) -> dict[str, dict
             "graph_summaries": fraud.get("graph_summary_faithful_rate"),
             "single_summaries": fraud.get("single_agent_summary_faithful_rate"),
         }
+        rows = (load(live / FRAUD / "results.json") or {}).get("rows")
+        if rows:
+            out[FRAUD]["cases"] = len(rows)
     for project, prefix in [(SEC, "sec_mcp_agent."), (FRAUD, "fraud_agents.")]:
         if project not in out:
             continue
@@ -96,8 +99,9 @@ def latest_with(runs: list[dict], project: str) -> dict | None:
 def headline(project: str, res: dict) -> str:
     if project == SEC:
         return f"{res['passed']} of {res['questions']} questions passed"
+    cases = f" on {res['cases']} cases" if res.get("cases") else ""
     return (
-        f"graph {pct(res['graph'])} pattern accuracy "
+        f"graph {pct(res['graph'])} pattern accuracy{cases} "
         f"(single agent {pct(res['single'])}, rules {pct(res['rules'])})"
     )
 

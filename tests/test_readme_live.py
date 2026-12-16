@@ -128,3 +128,11 @@ def test_missing_markers_fail(repo):
     (repo / "README.md").write_text("# Title\n", encoding="utf-8")
     with pytest.raises(SystemExit):
         readme_live.main(["1"], root=repo)
+
+
+def test_the_fraud_headline_names_how_many_cases(repo):
+    add_fraud(repo)
+    write(repo / "reports" / "live" / "fraud-investigation-agents" / "results.json",
+          {"rows": [{}] * 30})  # fmt: skip
+    text = run(repo, "45249221224", "2026-11-23")
+    assert "graph 80% pattern accuracy on 30 cases (single agent 40%, rules 80%)" in text

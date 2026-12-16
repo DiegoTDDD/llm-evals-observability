@@ -106,7 +106,7 @@ Latest live results, qwen2.5:3b on CPU-only runners, both projects' own eval scr
 | --- | --- | --- |
 | Run | [49459502225](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/49459502225) (2026-12-15) | [49459502225](https://github.com/DiegoTDDD/llm-evals-observability/actions/runs/49459502225) (2026-12-15) |
 | Project version | [499ca2e](https://github.com/DiegoTDDD/sec-mcp-agent/commit/499ca2e) | [d64fb86](https://github.com/DiegoTDDD/fraud-investigation-agents/commit/d64fb86) |
-| End-to-end | 17 of 22 questions passed | graph 83% pattern accuracy (single agent 40%, rules 80%) |
+| End-to-end | 17 of 22 questions passed | graph 83% pattern accuracy on 30 cases (single agent 40%, rules 80%) |
 | Text that states only what the tools returned (the projects' own checks) | 21 of 22 answers | graph 90% of summaries (single agent 50%) |
 | Traces in Langfuse (read back through its API) | 22 traces, 233 observations | 62 traces, 972 observations |
 | Observation types | 80 generations, 22 tool calls, 131 spans | 110 generations, 339 tool calls, 523 spans |
