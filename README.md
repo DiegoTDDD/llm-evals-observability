@@ -23,7 +23,7 @@ tracing nobody can see where the time and the errors go.
 every pull request (seconds)                        every week (hours, real model)
 ────────────────────────────                        ──────────────────────────────
 datasets/ (immutable, sha256 manifest)              each project's own eval script, unchanged,
-   └─ tool_calls/v1: 69 calls the model really         run under evalobs.instrument_run
+   └─ tool_calls/v2: 162 calls the model really        run under evalobs.instrument_run
       made in recorded runs                                │ OpenTelemetry spans: LLM calls (GenAI
           │                                                │ attributes, tokens), MCP tool calls,
           ▼                                                │ one root span per question/case
